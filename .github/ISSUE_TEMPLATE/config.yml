@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/sbox-cool/sbox-network-storage-server/security/advisories/new
+    about: Report security problems privately, never as a public issue.
+  - name: Questions and help
+    url: https://sboxns.com/discord-invite
+    about: Ask in the Network Storage Discord.
+  - name: Docs
+    url: https://sboxns.com/docs/
+    about: Setup, client library and server guides.

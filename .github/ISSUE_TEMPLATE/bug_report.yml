@@ -1,0 +1,32 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Library version (Library Manager), server version (`sbox-ns version`), s&box build.
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Operating system and database (SQLite or PostgreSQL).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: text
