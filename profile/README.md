@@ -11,8 +11,8 @@ curl -fsSL https://github.com/sbox-cool/sbox-network-storage-server/releases/lat
 
 | Repository | What it is |
 | --- | --- |
-| [sbox-network-storage-server](https://github.com/sbox-cool/sbox-network-storage-server) | The server and `sbox-ns` CLI. .NET, AGPL-3.0. [Live demo](https://demo.sboxns.com) |
-| [sbox-network-storage](https://github.com/sbox-cool/sbox-network-storage) | Client library and editor Sync Tool. Install from [sbox.game](https://sbox.game/sboxcool/network-storage). MIT |
+| [sbox-network-storage-server](https://github.com/sbox-cool/sbox-network-storage-server) | The server and `sbox-ns` CLI. .NET, AGPL-3.0 |
+| [sbox-network-storage](https://github.com/sbox-cool/sbox-network-storage) | Client library and editor Sync Tool. [Install guide](https://github.com/sbox-cool/sbox-network-storage/blob/main/docs/getting-started.md#install). MIT |
 | [sbox-ns-js](https://github.com/sbox-cool/sbox-ns-js) | JS/TS SDK for building custom backends (in development) |
 | [sboxns.com](https://github.com/sbox-cool/sboxns.com) | Website and docs |
 | [basic-chat-networking-for-s-box](https://github.com/sbox-cool/basic-chat-networking-for-s-box) | Example game: chat box backed by Network Storage |
